@@ -1,0 +1,671 @@
+import type { ChapterItem } from '../types/cms';
+
+/**
+ * Module 1 Chapters 1–7: Warm, friendly, beginner-first Indian stock market lessons.
+ * Every chapter matches Chapter 1's rich story-driven flow, spot illustration,
+ * definition & example callouts, comparison tables, beginner myth Q&A, and calm checklist.
+ */
+export const CHAPTERS_PART_1: ChapterItem[] = [
+  {
+    id: 'ch-01',
+    slug: '01-the-need-to-invest',
+    moduleId: 'module-1',
+    number: 1,
+    title: 'The Need to Invest',
+    summary:
+      'Think of this as a friendly chat over chai about why saving alone slowly loses ground to rising prices — and how simple investing helps your rupees quietly work harder for you.',
+    readingTime: '10 min read',
+    quizSlug: '01-the-need-to-invest',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'If you ask almost any Indian parent what to do with your first salary, you will probably hear great advice: "Do not spend everything. Save some money every month." That habit is genuinely wonderful — it builds discipline and keeps you safe during surprises. Yet there is one quiet detail most of us never learn in school: simply keeping money safe in a regular savings account does not keep its buying power safe.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Think back ten years. Remember how much a plate of masala dosa, a movie ticket, or a haircut cost? Or ask your parents what their monthly house rent was when they first started working. The rupee note in your wallet looks the exact same today, yet it buys noticeably less than it used to. Understanding this simple idea is the real reason people invest.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-1',
+        caption: 'Saving keeps cash handy for today. Investing helps your rupees grow faster than everyday prices over time.',
+      },
+      { type: 'heading', level: 2, text: 'Meet inflation — the invisible price climber' },
+      {
+        type: 'paragraph',
+        text: 'Inflation is just a fancy word for something very simple: everyday things slowly getting more expensive year after year. When inflation is around 6%, something that costs Rs. 100 today will cost roughly Rs. 106 next year. That Rs. 6 jump feels tiny in one year, almost invisible. Over ten or twenty years, though, those little jumps stack on top of each other like stairs.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Let us look at a realistic home budget. Suppose a young family in Pune, Bengaluru, or Jaipur spends Rs. 50,000 a month on groceries, rent, electricity, transport, and weekend outings. If prices rise at an average of 6% every year, maintaining that exact same lifestyle will cost nearly Rs. 89,542 a month after 10 years — and roughly Rs. 1.60 lakh a month after 20 years. Nobody upgraded to a luxury car or a bigger flat. Everything just became costlier.',
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'Real return (what you actually keep)',
+        body: 'Real return is simply your investment return minus inflation. If a fixed deposit pays 7% and inflation is 6%, your money looks 7% bigger on paper, yet your actual buying power grew by only about 1% before tax.',
+      },
+      { type: 'heading', level: 2, text: 'A quick story of two friends: Aarav and Meera' },
+      {
+        type: 'paragraph',
+        text: 'Suppose Aarav and Meera are both 25 and both manage to set aside Rs. 10,000 every single month. Aarav likes playing it ultra-safe, so he leaves all his money sitting idle in a regular bank savings account earning about 3.5% a year. Meera keeps a comfortable safety cushion in the bank first, and puts her long-term Rs. 10,000 a month into diversified equity investments (which, over long spans of time, can aim for illustrative returns around 12% per year — though never guaranteed in any single year).',
+      },
+      {
+        type: 'table',
+        caption: 'Rs. 10,000 invested every month — illustrative pre-tax comparison (not guaranteed)',
+        headers: ['Time Horizon', 'Money You Put In', 'Idle at 0%', 'Savings (~3.5%)', 'Equities (~12%)'],
+        rows: [
+          ['5 Years', 'Rs. 6.00 lakh', 'Rs. 6.00 lakh', 'Rs. 6.55 lakh', 'Rs. 8.25 lakh'],
+          ['10 Years', 'Rs. 12.00 lakh', 'Rs. 12.00 lakh', 'Rs. 14.37 lakh', 'Rs. 23.23 lakh'],
+          ['15 Years', 'Rs. 18.00 lakh', 'Rs. 18.00 lakh', 'Rs. 23.68 lakh', 'Rs. 50.46 lakh'],
+          ['20 Years', 'Rs. 24.00 lakh', 'Rs. 24.00 lakh', 'Rs. 34.81 lakh', 'Rs. 99.91 lakh'],
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Look closely at the bottom row! Both friends worked just as hard and saved the exact same Rs. 24 lakh out of their own pockets over 20 years. Yet Meera ends up near Rs. 1 crore while Aarav is around Rs. 34.8 lakh. The extra gap did not come from working two jobs or getting lucky with one secret tip — it came from giving her money time and letting compounding do the heavy lifting.',
+      },
+      { type: 'heading', level: 2, text: 'Compounding: the snowball effect in plain English' },
+      {
+        type: 'paragraph',
+        text: 'Imagine investing Rs. 1,00,000 today and earning a 12% return in the first year. That gives you Rs. 12,000 extra, so your balance becomes Rs. 1,12,000. Here is where the magic begins: in year two, you do not just earn 12% on your original Rs. 1,00,000 — you earn 12% on the entire Rs. 1,12,000! That gives you Rs. 13,440 instead of Rs. 12,000. Each year your gains start earning their own little gains.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Why starting even 5 years earlier feels like a superpower',
+        body: 'Notice in the table above how Meera’s wealth goes from Rs. 50.46 lakh in year 15 to Rs. 99.91 lakh in year 20 — almost doubling in just the last 5 years! The earliest years feel slow, so patience is your biggest advantage as a beginner.',
+      },
+      { type: 'heading', level: 2, text: 'Where can you actually invest in India?' },
+      {
+        type: 'paragraph',
+        text: 'Investing is not an "all-or-nothing" choice between hiding cash under a mattress and buying wild stocks. Think of different asset classes like different tools in a kitchen — you use a spoon for soup and a kadhai for sabzi. Each tool fits a different goal and timeline.',
+      },
+      {
+        type: 'table',
+        caption: 'Everyday asset classes in India — quick friendly guide',
+        headers: ['Asset Class', 'Best Used For', 'Ups & Downs (Risk)', 'How Fast to Cash Out'],
+        rows: [
+          ['Savings / FDs / Liquid Debt', 'Emergency money & goals within 1–3 years', 'Low', 'Very fast (same day to 1 day)'],
+          ['Gold (ETF / SGB)', 'Protecting against uncertainty & inflation', 'Moderate', 'Fast via exchange/ETFs'],
+          ['Real Estate', 'Owning a home or long-term rental asset', 'Moderate to High', 'Slow (months, paperwork & costs)'],
+          ['Equities (Stocks / Index)', 'Goals 5–10+ years away (wealth creation)', 'High in short term', 'Very fast (T+1 working day)'],
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"Is the stock market just gambling?" — Not when you invest calmly for the long run. Gambling relies on pure luck over minutes; equity investing means owning tiny pieces of real businesses that sell medicines, software, bikes, groceries, and banking services to millions of Indians.',
+          '"Do I need Rs. 1 lakh to start?" — Not at all. Today you can comfortably learn and begin with Rs. 500 or Rs. 1,000 a month.',
+          '"What if the market falls right after I invest?" — Short-term dips happen all the time! Think of them as normal weather, not a broken engine. That is exactly why we only put money we do NOT need next month into stocks.',
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Your calm checklist before buying your first share' },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Build your floor before climbing the ladder',
+        body: 'First, keep 6 months of basic living expenses (say Rs. 1.5 lakh to Rs. 3 lakh depending on your lifestyle) inside a safe bank account or FD. Second, pay off expensive credit card bills (which often charge 36%+ per year!). Third, make sure you have basic health insurance. Once those three pillars are steady, long-term investing becomes wonderfully stress-free.',
+      },
+    ],
+    keyTakeaways: [
+      'Saving keeps rupees safe for short-term needs, while inflation (around 6%/year) slowly reduces what idle cash can buy.',
+      'Real return = Investment return minus inflation — always compare against rising prices, not just the headline rate.',
+      'Compounding grows fastest in later years: Rs. 10,000/month over 20 years (Rs. 24 lakh invested) illustrates growth near Rs. 1 crore at 12%.',
+      'Match your money to your timeline: safe debt for short-term goals (under 3 years), diversified equities for long-term wealth (5–10+ years).',
+      'Build an emergency fund and clear high-interest credit card debt before putting surplus savings into the stock market.',
+    ],
+  },
+  {
+    id: 'ch-02',
+    slug: '02-regulators',
+    moduleId: 'module-1',
+    number: 2,
+    title: 'Regulators',
+    summary:
+      'Think of regulators as calm, impartial cricket umpires — making sure everyone follows the exact same rules so you can buy a share safely from your phone.',
+    readingTime: '9 min read',
+    quizSlug: '02-regulators',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Stop for a moment and appreciate how wild modern investing really is. Sitting on your couch in Kochi or Lucknow, you tap "Buy" on your phone and pay Rs. 1,500 for a share belonging to a total stranger sitting in Ahmedabad or Kolkata. You never meet that person, you never shake hands, and you never sign a paper deed. Yet the next working day, that share sits cleanly inside your Demat account and the seller receives every single rupee.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Why can you trust that system without losing sleep? Because India has strong, independent financial regulators watching the whole pitch. Just like a cricket match falls apart without fair umpires enforcing the rules, financial markets only stay trustworthy when someone neutral makes sure nobody cheats.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-2',
+        caption: 'Regulators act like impartial umpires: writing clear rules, licensing players, and stepping in whenever someone breaks fair play.',
+      },
+      { type: 'heading', level: 2, text: 'What could go wrong without a referee?' },
+      {
+        type: 'paragraph',
+        text: 'Imagine a bustling bazaar with zero rules. A company could brag about Rs. 500 crore in imaginary profits just to sell overpriced shares. An executive who secretly knows bad news could quietly sell their shares before warning the public. Or a shaky broker could mix your hard-earned Rs. 50,000 with their own office rent money. Without oversight, honest everyday savers would quickly lose trust and walk away.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Regulators prevent that chaos through three straightforward jobs: writing clear rules everyone can read, licensing every company or app that touches investor money, and punishing rule-breakers with stiff fines or bans.',
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'SEBI (Securities and Exchange Board of India)',
+        body: 'SEBI is the main umpire of the Indian stock market. Formed as a statutory body in 1992, it oversees stock exchanges (NSE, BSE), brokers, mutual funds, IPOs, depositories, and market advisers so everyday investors get a fair shake.',
+      },
+      { type: 'heading', level: 2, text: 'Meet India’s four main financial watchdogs' },
+      {
+        type: 'paragraph',
+        text: 'Indian finance is so vast that one single office cannot watch everything alone. Instead, four specialised watchdogs divide the responsibility neatly — each protecting one big part of your financial life.',
+      },
+      {
+        type: 'table',
+        caption: 'Who watches what in Indian finance — quick cheat sheet',
+        headers: ['Regulator', 'Full Name', 'What You Know It For', 'Simple Analogy'],
+        rows: [
+          ['SEBI', 'Securities and Exchange Board of India', 'Stocks, NSE/BSE, brokers, IPOs, mutual funds', 'Stock market umpire'],
+          ['RBI', 'Reserve Bank of India', 'Banks, UPI, currency notes, home loan repo rates', 'Head of banking & cash'],
+          ['IRDAI', 'Insurance Regulatory and Development Authority of India', 'Term life, health, bike & car insurance', 'Insurance rulebook keeper'],
+          ['PFRDA', 'Pension Fund Regulatory and Development Authority', 'National Pension System (NPS) & retirement funds', 'Pension safety guard'],
+        ],
+      },
+      { type: 'heading', level: 2, text: 'A real-life timeline: how SEBI protects you every step' },
+      {
+        type: 'table',
+        caption: 'Where SEBI quietly steps in during your investing journey',
+        headers: ['Moment', 'What Could Go Wrong', 'How SEBI Rule Protects You'],
+        rows: [
+          ['Opening an account', 'Fake apps stealing KYC or money', 'Mandatory SEBI registration & verified e-KYC'],
+          ['Applying to an IPO', 'Hidden debts or exaggerated sales', 'DRHP disclosures reviewed before public bidding'],
+          ['Placing a Rs. 25,000 trade', 'Insiders trading on secret news', 'Strict insider-trading laws & equal public filings'],
+          ['Leaving idle cash', 'Broker misusing client funds', 'Segregated client accounts & periodic settlement'],
+          ['Something goes wrong', 'Complaints getting ignored', 'SCORES online grievance portal for formal escalation'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Example: How SEBI checks an Rs. 800 crore IPO',
+        body: 'Imagine a popular coffee chain wants to raise Rs. 800 crore from the public through an IPO. Before asking you for a single rupee, it submits a detailed document called the Draft Red Herring Prospectus (DRHP) to SEBI. SEBI reviews it to confirm risks, debts, lawsuits, and promoter backgrounds are clearly disclosed — so you can read the full picture before deciding whether to apply.',
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"If a stock is SEBI-regulated, can it still lose money?" — Yes! Regulation guarantees honest rules and fair disclosures, never that a business will grow forever.',
+          '"Can an unregistered Telegram or WhatsApp group give stock tips?" — SEBI cracks down heavily on unregistered tipsters promising guaranteed 2x returns. Always verify advisers on SEBI’s official directory.',
+          '"What happens if I have a serious billing error with my broker?" — First raise a support ticket with your broker. If unresolved, you can escalate calmly via the exchange or SEBI’s SCORES portal.',
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Your quick two-question safety check' },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Fair rules do not mean guaranteed profits',
+        body: 'Think back to the cricket umpire. They ensure the bowler bowls legally and nobody tampers with the ball — they do not promise your favourite team will win! Always ask two calm questions before trusting any platform: "Is it properly registered with SEBI?" and "Do I genuinely understand what I am buying?"',
+      },
+    ],
+    keyTakeaways: [
+      'SEBI is India’s primary stock market regulator, overseeing exchanges, brokers, mutual funds, IPOs, and depositories.',
+      'RBI guards banks, UPI, currency, and interest rates; IRDAI oversees insurance; PFRDA regulates pension schemes like NPS.',
+      'SEBI enforces equal public disclosures, segregates client funds, curbs insider trading, and runs the SCORES grievance portal.',
+      'Regulators make sure the game is fair — they never guarantee stock prices or protect you from normal business losses.',
+      'Always verify SEBI registration before using any investing app, broker, or paid research adviser.',
+    ],
+  },
+  {
+    id: 'ch-03',
+    slug: '03-financial-intermediaries',
+    moduleId: 'module-1',
+    number: 3,
+    title: 'Financial Intermediaries',
+    summary:
+      'Meet the friendly behind-the-scenes team — brokers, depositories (CDSL & NSDL), clearing corporations, and banks — that turn one tap on your phone into safe share ownership.',
+    readingTime: '9 min read',
+    quizSlug: '03-financial-intermediaries',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'When you order masala dosa on a food delivery app, you press one simple button — yet behind the scenes a restaurant, a payment gateway, a delivery rider, and a live map all coordinate effortlessly. Buying a share works the exact same way! You tap "Buy" once inside your investing app, and a small, regulated team of financial intermediaries quietly handles the money and shares so everything lands safely.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Think how overwhelming life would be if every single investor out of more than 10 crore Indians knocked directly on NSE’s front door asking to deposit Rs. 5,000 or download a contract note! Intermediaries keep the system fast, clean, and reliable by letting each specialist handle one exact job.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-3',
+        caption: 'Your money and shares travel across a verified relay chain: Bank → Broker → Exchange → Demat Locker (CDSL / NSDL).',
+      },
+      { type: 'heading', level: 2, text: 'Meet the five key players behind every trade' },
+      {
+        type: 'table',
+        caption: 'The five intermediaries behind a Rs. 25,000 stock purchase',
+        headers: ['Intermediary', 'Everyday Analogy', 'What They Actually Do'],
+        rows: [
+          ['Linked Bank Account', 'Your wallet at home', 'Sends Rs. 25,000 via UPI/net banking and receives payouts/dividends'],
+          ['Stockbroker', 'Your online shopping app', 'Checks KYC, provides the interface, routes orders to NSE/BSE'],
+          ['Stock Exchange (NSE/BSE)', 'The busy digital marketplace', 'Matches your buy order with a willing seller at a fair price'],
+          ['Clearing Corporation', 'The neutral escrow guarantee', 'Ensures both cash and shares swap cleanly without default'],
+          ['Depository (CDSL / NSDL)', 'Your digital bank locker', 'Holds your shares electronically under your own PAN card'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'Demat account & Depository Participant (DP)',
+        body: 'Decades ago, shares were actual paper certificates stored in steel cupboards — they could tear, get lost, or take weeks to transfer! Today, **Demat** (short for "dematerialised") holds shares electronically inside CDSL or NSDL. Your broker acts as a **Depository Participant (DP)** — simply the friendly window through which you view and manage your locker.',
+      },
+      { type: 'heading', level: 2, text: 'Follow one Rs. 25,000 buy order step by step' },
+      {
+        type: 'list',
+        ordered: true,
+        items: [
+          'You transfer Rs. 25,000 from your linked savings account into your trading ledger via UPI.',
+          'You open your broker app and place a buy order for 10 shares priced at Rs. 2,500 each.',
+          'Your broker immediately forwards the order to NSE or BSE, which matches you with a seller offering 10 shares at Rs. 2,500.',
+          'The Clearing Corporation steps into the middle, locking both obligations so neither buyer nor seller can back out.',
+          'By the next working day (T+1), the seller receives Rs. 25,000 and all 10 shares sit safely inside your CDSL or NSDL Demat locker!',
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Full-service vs discount brokers — which fits you?' },
+      {
+        type: 'table',
+        caption: 'Comparing the two common types of Indian stockbrokers',
+        headers: ['Feature', 'Discount Broker', 'Full-Service Broker'],
+        rows: [
+          ['Equity delivery brokerage', 'Often Rs. 0 (plus statutory taxes)', 'Often 0.1% – 0.5% of trade value'],
+          ['Intraday / F&O fee', 'Usually flat Rs. 20 per order', 'Percentage-based or bundled plans'],
+          ['Advisory & research', 'Minimal — clean DIY tools', 'Dedicated advisor & research reports'],
+          ['Best for', 'Self-paced learners & long-term SIPs', 'Investors who want hand-held advice'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Story: What if your broker app shuts down tomorrow?',
+        body: 'Imagine Rohan has Rs. 4.5 lakh of shares bought through a broker app that suddenly closes its doors. Does Rohan lose his shares? **No!** His shares are NOT stored on the broker’s computers — they sit directly under Rohan’s PAN inside India’s depositories (CDSL or NSDL). He can calmly open an account with another SEBI-registered broker and transfer his holdings cleanly.',
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"Do I need two different logins for CDSL and NSDL?" — Nope! When you open your broker account, it automatically links to whichever depository your broker uses (you only need one).',
+          '"Why do I have to link a bank account?" — For your own safety! Funds can only enter or exit through your verified bank account, blocking strangers from siphoning payouts.',
+          '"Are CDSL and NSDL government-backed or safe?" — Both are tightly regulated market infrastructure institutions overseen directly by SEBI, holding crores of Indian investor accounts.',
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Your calm takeaway before opening an account',
+        body: 'You need three simple pieces connected together: a **Bank account** (for money), a **Trading account** (via a broker, for buying/selling), and a **Demat account** (via CDSL/NSDL, to hold shares). Today, almost every modern broker sets up Trading + Demat in one smooth 10-minute online flow.',
+      },
+    ],
+    keyTakeaways: [
+      'Every online trade flows cleanly across five specialists: Bank, Broker, Exchange, Clearing Corporation, and Depository.',
+      'Your shares are stored electronically in Demat form directly with CDSL or NSDL — NOT on your broker’s balance sheet.',
+      'A Depository Participant (usually your broker) simply gives you convenient access to your Demat locker.',
+      'Discount brokers keep fees ultra-low for DIY investors; full-service brokers charge more in exchange for advice and research.',
+      'Clearing corporations eliminate counterparty default risk so you never worry about a stranger failing to deliver shares.',
+    ],
+  },
+  {
+    id: 'ch-04',
+    slug: '04-the-ipo-markets-part-1',
+    moduleId: 'module-1',
+    number: 4,
+    title: 'The IPO Markets, Part 1',
+    summary:
+      'Ever wondered how a small startup run out of a garage turns into a household name on the stock exchange? Walk through that exciting journey from seed rupees to going public.',
+    readingTime: '9 min read',
+    quizSlug: '04-the-ipo-markets-part-1',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Before a famous company’s shares ever show up on your phone, it spends years growing quietly behind the scenes. Think of a neighbourhood tea stall or tiffin kitchen that becomes wildly popular — first serving 30 office workers, then opening five cloud kitchens, and eventually dreaming of reaching 40 Indian cities. Big dreams need serious money!',
+      },
+      {
+        type: 'paragraph',
+        text: 'That bridge — from a small private idea to a publicly traded company anyone in India can own a piece of — is one of the coolest stories in business. Understanding how it works helps you spot why companies launch IPOs in the first place.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-4',
+        caption: 'Most great companies raise capital in stages — moving from family savings to angels, VCs, and finally everyday public investors.',
+      },
+      { type: 'heading', level: 2, text: 'Two ways a growing business raises money' },
+      {
+        type: 'table',
+        caption: 'Debt funding vs Equity funding — plain-English comparison',
+        headers: ['Feature', 'Debt (Bank Loan)', 'Equity (Selling Shares)'],
+        rows: [
+          ['What does the investor get?', 'Fixed interest + principal back', 'Partial ownership of the business'],
+          ['If sales slow down temporarily', 'Interest EMIs must still be paid!', 'No fixed EMI; owners share the pause'],
+          ['If business grows 10x huge', 'Bank only earns its fixed interest', 'Shareholders enjoy huge upside!'],
+          ['Does promoter ownership shrink?', 'No', 'Yes — called equity dilution'],
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Follow "ChaiKart" from Rs. 20 lakh to Rs. 500 crore' },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'From two friends in a flat to a public brand',
+        body: 'Two college friends start **ChaiKart** with **Rs. 20 lakh** of family savings (owning 100%). A year later, customers love it — an angel investor puts in **Rs. 1 crore** for 10% ownership (founders now own 90%, worth Rs. 9 crore on paper!). Later, a Venture Capital fund invests **Rs. 40 crore** to open 100 kitchens across Bengaluru, Hyderabad, and Delhi. Years later, once ChaiKart turns steadily profitable, it decides to raise **Rs. 500 crore** from the public via an **IPO**.',
+      },
+      { type: 'heading', level: 2, text: 'The funding ladder before an IPO' },
+      {
+        type: 'table',
+        caption: 'Typical funding milestones in an Indian company’s life',
+        headers: ['Stage', 'Typical Backers', 'Rough Cheque Size', 'Main Goal'],
+        rows: [
+          ['Bootstrapping', 'Founders & family', 'Rs. 5 lakh – Rs. 50 lakh', 'Build first product & win early loyal fans'],
+          ['Angel Round', 'Successful founders / HNIs', 'Rs. 50 lakh – Rs. 3 crore', 'Hire core team & prove business works'],
+          ['Venture Capital (VC)', 'Series A/B/C funds', 'Rs. 10 crore – Rs. 200+ crore', 'Expand nationwide & build strong brand'],
+          ['Private Equity (PE)', 'Large institutional funds', 'Rs. 200 crore+', 'Scale profitable business ready for listing'],
+          ['IPO (Going Public)', 'Everyday retail + big funds', 'Rs. 100 crore – Rs. 10,000+ crore', 'Long-term public capital & transparency'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'Equity dilution (smaller slice, much bigger pizza)',
+        body: 'Whenever a company creates brand-new shares to welcome fresh investors, existing owners’ percentage shrinks slightly — that is called **dilution**. Think of it warmly: owning **60% of a Rs. 100 crore pizza** (Rs. 60 crore) is far better than owning **100% of a Rs. 2 crore pizza** (Rs. 2 crore)!',
+      },
+      { type: 'heading', level: 2, text: 'Why do mature companies bother going public?' },
+      {
+        type: 'list',
+        items: [
+          'Raise massive growth capital: Build factories, expand stores, invest in technology, or retire expensive bank loans.',
+          'Offer a fair exit to early believers: Angels, VCs, and early employees can finally sell part of their stake cleanly on NSE/BSE.',
+          'Trust & visibility: Being listed puts audited numbers in front of millions of customers and partners, boosting credibility.',
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Common beginner myths (let’s clear them up!)' },
+      {
+        type: 'list',
+        items: [
+          '"Is a company only launching an IPO because it is struggling?" — Usually the opposite! Strong companies raise public money to expand faster, though smart investors still read whether proceeds fund growth or just early exits.',
+          '"Do founders lose control right after an IPO?" — Rarely! Most Indian promoters continue holding 40%–75% of the company after listing.',
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'What comes next?',
+        body: 'Now that you know **why** a company walks up to the stock exchange door, Chapter 5 walks right inside — showing you step by step how everyday retail investors actually apply for an IPO using price bands, lot sizes, and ASBA!',
+      },
+    ],
+    keyTakeaways: [
+      'Growing businesses fund expansion through either debt (fixed interest loans) or equity (selling ownership shares).',
+      'Companies typically move from bootstrapping → angel rounds → VC → PE before launching an IPO.',
+      'Dilution reduces percentage ownership when fresh shares are issued, while aiming to grow the total rupee value of the company.',
+      'IPOs help mature companies raise large public capital, offer early backers liquidity, and build nationwide credibility.',
+      'Not all IPO proceeds are equal — always check whether money funds business growth or existing investor exits.',
+    ],
+  },
+  {
+    id: 'ch-05',
+    slug: '05-the-ipo-markets-part-2',
+    moduleId: 'module-1',
+    number: 5,
+    title: 'The IPO Markets, Part 2',
+    summary:
+      'A calm, practical walkthrough of applying for an Indian IPO — reading price bands, lot sizes, ASBA blocking, oversubscription lotteries, and listing day surprises.',
+    readingTime: '9 min read',
+    quizSlug: '05-the-ipo-markets-part-2',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Whenever a well-known brand announces an IPO in India, friends suddenly start buzzing on WhatsApp: "Applied for 2 lots!" or "Retail subscribed 18 times!" Without knowing the rules, it can sound like a frantic ticket rush. Once you see the simple steps, applying for an IPO feels calm, tidy, and completely under your control.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-5',
+        caption: 'First read the DRHP summary, pick your bid inside the price band (or Cut-off), block money safely via ASBA, then watch listing day.',
+      },
+      { type: 'heading', level: 2, text: 'Key words on every Indian IPO ticket' },
+      {
+        type: 'table',
+        caption: 'Decoding every term before you tap Apply',
+        headers: ['Term', 'Plain-English Meaning', 'Simple Rupee Example'],
+        rows: [
+          ['DRHP / RHP', 'Company’s official public rulebook & risk report', 'Shows 3 years of revenue, profits, debts & risks'],
+          ['Price Band', 'Minimum & maximum bid range per share', 'Rs. 475 (floor) to Rs. 500 (cap) per share'],
+          ['Lot Size', 'Minimum fixed bundle of shares you must apply for', '30 shares × Rs. 500 = Rs. 15,000 per lot'],
+          ['Cut-off Price', 'Retail checkbox accepting final discovered price', 'Keeps your bid valid if issue prices at Rs. 500'],
+          ['Listing Day', 'First morning shares trade openly on NSE / BSE', 'Usually around 10:00 AM IST a few days after close'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'ASBA (Application Supported by Blocked Amount)',
+        body: 'In the old days, people mailed paper cheques and waited weeks for refunds! Today with **ASBA / UPI mandates**, your **Rs. 15,000** never leaves your bank account right away — it is simply **paused (blocked)**. If you win allotment, it deducts automatically. If you do not win, the block lifts and your Rs. 15,000 is instantly yours again!',
+      },
+      { type: 'heading', level: 2, text: 'Who gets what slice of an IPO?' },
+      {
+        type: 'table',
+        caption: 'Typical Indian book-built IPO investor quotas',
+        headers: ['Category', 'Who Fits Here', 'Typical Quota & Limit'],
+        rows: [
+          ['RII (Retail)', 'Everyday individual investors like us', 'Up to Rs. 2,00,000 (usually ~35% of issue)'],
+          ['NII / HNI', 'High-net-worth individuals & small firms', 'Above Rs. 2,00,000 (usually ~15% of issue)'],
+          ['QIB', 'Mutual funds, banks, insurers, foreign funds', 'Large institutions (usually ~50% of issue)'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Why applying for 5 lots in one PAN doesn’t always beat 1 lot!',
+        body: 'Suppose an IPO sets aside **1 lakh** retail lots, and excited citizens apply for **10 lakh** lots (10x oversubscribed). Under SEBI’s fair lottery rule, everyone receives **at most 1 lot** before anyone gets a second! So applying for 5 lots (Rs. 75,000) under one PAN does NOT give 5x better odds than applying for 1 lot (Rs. 15,000) in a heavily oversubscribed IPO.',
+      },
+      { type: 'heading', level: 2, text: 'Step-by-step IPO timeline (quick mental map)' },
+      {
+        type: 'list',
+        ordered: true,
+        items: [
+          'Bidding Window Opens (usually 3 working days): Pick your lot count, tick Cut-off, and approve the UPI mandate.',
+          'Basis of Allotment: The registrar calculates demand and runs a fair lottery if retail bids exceed available shares.',
+          'Unblock / Demat Credit: Unlucky bids unblock cleanly; lucky bids see shares appear in CDSL/NSDL Demat.',
+          'Listing Day (10:00 AM IST): The company officially starts trading freely on NSE & BSE!',
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"Does every IPO pop up 40% on listing day?" — Definitely not! Some jump happily; others list flat or even drop 10%–20% below issue price when valuations are stretched.',
+          '"Can I skip reading the huge 400-page RHP?" — Yes, just skim the key sections: Objects of the Issue (where money goes), Financial Summary (sales & profit trend), Debt, and top 5 Risk Factors.',
+          '"If I miss an IPO, is the chance gone forever?" — Not at all! You can buy the exact same company calmly on NSE/BSE any weekday after it lists — often after seeing a couple of quarterly reports first.',
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Golden IPO question',
+        body: 'Before approving any UPI mandate, pause for five seconds and ask: **"Would I still feel calm holding this business for the next 3 to 5 years even if it listed 10% lower?"** If yes, you are thinking like an investor, not a gambler.',
+      },
+    ],
+    keyTakeaways: [
+      'Retail investors apply in fixed lots (usually near Rs. 15,000) inside the price band; ticking "Cut-off" keeps your bid valid.',
+      'ASBA / UPI safely blocks bid money inside your own bank account — unallotted bids simply unblock automatically.',
+      'RII covers bids up to Rs. 2 lakh; QIBs are large mutual funds/banks; NIIs are higher-ticket non-institutional bidders.',
+      'In heavily oversubscribed IPOs, a fair lottery gives maximum 1 lot per winning retail PAN before extras.',
+      'Listing day profits are never guaranteed — always check business quality, debt, and valuation first.',
+    ],
+  },
+  {
+    id: 'ch-06',
+    slug: '06-the-stock-markets',
+    moduleId: 'module-1',
+    number: 6,
+    title: 'The Stock Markets',
+    summary:
+      'Think of NSE and BSE as giant, spotless digital marketplaces — except instead of mangoes or clothes, millions of buyers and sellers swap pieces of India’s top businesses.',
+    readingTime: '8 min read',
+    quizSlug: '06-the-stock-markets',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Once an IPO wraps up and the ceremonial bell rings on listing morning, the real everyday life of a stock begins! From that moment on, anyone in India can buy or sell that company’s shares Monday through Friday on our two flagship exchanges: the **National Stock Exchange (NSE)** and the **Bombay Stock Exchange (BSE)**. Fun fact: BSE on Mumbai’s Dalal Street started in **1875**, making it Asia’s oldest stock exchange!',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-6',
+        caption: 'Exchanges continuously match eager buyers (Bids) and willing sellers (Asks) during market hours: 9:15 AM to 3:30 PM IST.',
+      },
+      { type: 'heading', level: 2, text: 'Primary vs Secondary market (one easy analogy)' },
+      {
+        type: 'table',
+        caption: 'Comparing the Primary Market and Secondary Market',
+        headers: ['Feature', 'Primary Market (IPO / FPO)', 'Secondary Market (NSE / BSE)'],
+        rows: [
+          ['Who is selling the share?', 'The company itself', 'Another existing investor'],
+          ['Where does your Rs. 15,000 go?', 'To the company (or selling promoters)', 'Straight to the investor who sold to you'],
+          ['When can you buy?', 'Only during the short issue window', 'Any weekday, 9:15 AM – 3:30 PM IST'],
+          ['Simple analogy', 'Buying a brand-new scooter from showroom', 'Buying a well-kept scooter from another owner'],
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Why do share prices move every single second?' },
+      {
+        type: 'paragraph',
+        text: 'Think of a rainy evening outside a metro station. If 200 commuters suddenly want an umbrella and a shopkeeper only has 15 left, prices jump quickly! If the sun shines brightly the next morning, nobody rushes and prices soften. Stock prices move the exact same way — driven continuously by **supply and demand** based on what buyers and sellers expect about a company’s **future profits**.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Example: Why a profitable company’s stock can still dip',
+        body: 'Suppose a well-loved Indian IT company earns **Rs. 1,000 crore** profit this quarter — up 15% from last year! Sounds terrific, right? Yet if analysts had expected **Rs. 1,200 crore**, some large funds may sell slightly because reality fell short of what was already priced in. Markets constantly look forward at expectations, not just backward at last year.',
+      },
+      { type: 'heading', level: 2, text: 'Understanding your Indian market clock' },
+      {
+        type: 'table',
+        caption: 'Regular Indian equity market timings (Monday to Friday, IST)',
+        headers: ['Window', 'Timing (IST)', 'What Happens'],
+        rows: [
+          ['Pre-open session', '9:00 AM – 9:15 AM', 'Early orders gather to discover a calm opening price'],
+          ['Normal trading', '9:15 AM – 3:30 PM', 'Live buying & selling across all NSE/BSE equities'],
+          ['Closing price calculation', '3:00 PM – 3:30 PM', 'Weighted average sets the official daily closing price'],
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'Liquidity (how smoothly you can enter or exit)',
+        body: 'A stock with **high liquidity** has lakhs of active buyers and sellers every minute — letting you buy or sell **Rs. 50,000** near the exact live price with tiny friction. Tiny, thinly traded stocks can have wide price gaps, making exits much harder when you actually need cash.',
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"Should I buy on NSE or BSE — is there a difference?" — For big liquid stocks, prices are almost identical (usually within paisa). Most modern broker apps let you pick either seamlessly.',
+          '"Does the company lose cash whenever its share price drops 3%?" — No! Day-to-day secondary trades swap money between investors; the company’s bank account stays untouched.',
+          '"Do I have to stare at the live screen from 9:15 to 3:30?" — Definitely not! Long-term investors often check holdings calmly once a month or quarter.',
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Calm reminder',
+        body: 'When a good company’s stock dips 2% on a Tuesday with zero bad business news, remember: the stock market is just an auction of moods in the short run. Over years, real profits and steady sales do the talking.',
+      },
+    ],
+    keyTakeaways: [
+      'Primary market (IPO) puts fresh money into the company; secondary market (NSE/BSE) swaps shares between investors.',
+      'India’s main equity trading window runs Monday–Friday, 9:15 AM to 3:30 PM IST.',
+      'Stock prices tick continuously on supply and demand driven by changing expectations of future earnings.',
+      'High liquidity keeps bid-ask gaps tiny and lets investors enter or exit smoothly near the fair price.',
+      'Day-to-day price dips do not empty a company’s bank account — business strength wins over long horizons.',
+    ],
+  },
+  {
+    id: 'ch-07',
+    slug: '07-the-stock-markets-index',
+    moduleId: 'module-1',
+    number: 7,
+    title: 'The Stock Markets Index',
+    summary:
+      'Finally understand what "Nifty rose 180 points" really means — meet Nifty 50, Sensex, free-float weighting, and how indices act as simple market thermometers.',
+    readingTime: '8 min read',
+    quizSlug: '07-the-stock-markets-index',
+    isPlaceholderContent: false,
+    body: [
+      {
+        type: 'paragraph',
+        text: 'More than 5,000 companies trade across India’s stock exchanges. Imagine checking every single one every evening just to answer a simple question: *"Did Indian businesses have a good day today?"* Impossible! Instead, markets give us a **stock market index** — a neat, curated basket of representative companies that summarizes the whole mood in one single glance, just like a thermometer reads a room’s temperature.',
+      },
+      {
+        type: 'illustration',
+        key: 'chapter-7',
+        caption: 'Indices like Nifty 50 (NSE) and Sensex (BSE) turn thousands of flickering stock ticks into one calm market barometer.',
+      },
+      { type: 'heading', level: 2, text: 'India’s major indices at a glance' },
+      {
+        type: 'table',
+        caption: 'Broad headline indices vs sectoral baskets',
+        headers: ['Index Name', 'Exchange', 'Companies Included', 'What It Tracks'],
+        rows: [
+          ['Nifty 50', 'NSE', '50 top large-cap firms', 'Flagship barometer of India’s biggest, most liquid companies'],
+          ['Sensex', 'BSE', '30 top large-cap firms', 'India’s oldest and most quoted headline index'],
+          ['Nifty Next 50', 'NSE', 'Next 50 large firms', 'Rising contenders right behind the top 50'],
+          ['Nifty Midcap 150', 'NSE', '150 mid-sized firms', 'Growth pulse of medium-sized Indian businesses'],
+          ['Nifty Bank / IT / Pharma', 'NSE', 'Industry-specific sets', 'Performance of one focused sector at a time'],
+        ],
+      },
+      { type: 'heading', level: 2, text: 'Free-float weighting: why giants carry bigger voices' },
+      {
+        type: 'paragraph',
+        text: 'Inside Nifty 50, every company does NOT carry the same 2% weight. Bigger businesses influence the index more — specifically based on **free-float market capitalisation**. That smartly counts *only* the shares that everyday public investors can freely buy and sell, skipping locked-in promoter or government shares.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Example: Calculating free-float weight in rupees',
+        body: 'Imagine Company A has a total market value of **Rs. 1,00,000 crore**, with its founding family holding **60%** (Rs. 60,000 crore locked) and public investors freely trading **40%** (Rs. 40,000 crore). Only that **Rs. 40,000 crore** free-float slice decides Company A’s weight inside the index!',
+      },
+      { type: 'heading', level: 2, text: 'Why indices automatically stay healthy over decades' },
+      {
+        type: 'paragraph',
+        text: 'Here is a comforting secret: Nifty 50 does not stay frozen forever. Twice a year, the index committee reviews the basket. If a once-giant business fades and shrinks, it steps out — and a thriving rising Indian business steps right in! That self-cleaning feature is why simple index investing works so calmly over long stretches.',
+      },
+      {
+        type: 'callout',
+        variant: 'definition',
+        title: 'Benchmarking (measuring honestly)',
+        body: 'A **benchmark** is simply a fair measuring tape. If your self-picked stock portfolio returns **10%** in a year while Nifty 50 gained **18%**, the index politely shows you would have earned more with far less stress!',
+      },
+      { type: 'heading', level: 2, text: 'Common beginner fears (totally normal!)' },
+      {
+        type: 'list',
+        items: [
+          '"Is Sensex better than Nifty because its number is bigger (e.g. 75,000 vs 23,000)?" — Not at all! Their starting base numbers were just set differently decades ago. Always compare **percentage returns**, never raw points!',
+          '"Can I directly buy one unit of Nifty 50?" — Not the index math itself, yet you CAN invest in it easily via low-cost Nifty 50 **Index Funds or ETFs**.',
+          '"Does Nifty 50 stay safe from crashes?" — In broad downturns, indices dip too — though diversified baskets carry far less single-company blow-up risk than betting everything on one stock.',
+        ],
+      },
+      {
+        type: 'callout',
+        variant: 'note',
+        title: 'Your calm takeaway',
+        body: 'Next time a headline shouts *"Sensex tumbles 500 points!"*, calmly divide 500 by 75,000 — that is barely **0.67%**! Checking percentages instead of scary raw point headlines keeps your investing mood peaceful.',
+      },
+    ],
+    keyTakeaways: [
+      'A stock market index acts like a thermometer summarizing how a curated group of companies performed.',
+      'Nifty 50 tracks 50 major NSE companies; Sensex tracks 30 major BSE companies.',
+      'Free-float market capitalisation counts only shares freely available for public trading, excluding locked-in holdings.',
+      'Always judge market moves in percentages, not scary raw point swings.',
+      'Indices rebalance periodically — replacing fading firms with stronger ones — and serve as honest benchmarks.',
+    ],
+  },
+];

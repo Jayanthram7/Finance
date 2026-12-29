@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Investo Design Tokens — Modern Fintech Education (Blue Tone)
+   Palette: Deep navy text, confident royal blue brand accent, semantic green
+   for profit/correct quiz answers, warm red for incorrect answers/dips,
+   crisp white & soft slate surfaces, ambient elevation.
+   Defaults to light (white) mode; dark mode via [data-theme="dark"].
+   ========================================================================== */
+
+:root {
+  --font-display: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Light mode surfaces & ink (default white mode) */
+  --bg: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f7fc;
+  --bg-tint: #eff5ff;
+  --bg-paper: #ffffff;
+
+  --text-primary: #0f172a;
+  --text-secondary: #3b4b63;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Primary confident fintech blue accent */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eff5ff;
+  --accent-border: #93c5fd;
+  --accent-text: #1d4ed8;
+  --accent-ink: #ffffff;
+  --accent-rgb: 37, 99, 235;
+
+  /* Semantic success (growth graph & quiz correct feedback) */
+  --success: #0b8a5e;
+  --success-soft: #e9f7f1;
+  --success-border: #8ad6b9;
+  --success-text: #086e4a;
+
+  /* Warm red — strictly reserved for incorrect quiz answers & initial dip */
+  --error: #c4392b;
+  --error-soft: #fef1ef;
+  --error-border: #eab3ac;
+  --error-text: #9e291d;
+
+  /* Clean fintech hairline borders & ambient shadows */
+  --border-ink: #d5deea;
+  --border-subtle: #e2e8f0;
+  --border-hairline: #edf2f7;
+  --shadow-color: rgba(15, 23, 42, 0.08);
+  --highlight-mark: #dbeafe;
+  --highlight-ink: #0f172a;
+
+  /* Radii & Layout */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --nav-height: 70px;
+  --reading-width: 680px;
+  --container-width: 1220px;
+
+  /* Soft layered fintech shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07), 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.1), 0 4px 12px rgba(15, 23, 42, 0.04);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #0b1220;
+  --bg-surface: #111a2c;
+  --bg-subtle: #162238;
+  --bg-tint: #13223d;
+  --bg-paper: #fbfbf8;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #90a2ba;
+  --text-inverse: #06141f;
+
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --accent-border: rgba(96, 165, 250, 0.45);
+  --accent-text: #7db4ff;
+  --accent-ink: #ffffff;
+  --accent-rgb: 59, 130, 246;
+
+  --success: #22c58b;
+  --success-soft: rgba(34, 197, 139, 0.14);
+  --success-border: rgba(34, 197, 139, 0.45);
+  --success-text: #4be0aa;
+
+  --error: #ef6757;
+  --error-soft: rgba(239, 103, 87, 0.14);
+  --error-border: rgba(239, 103, 87, 0.45);
+  --error-text: #ff9487;
+
+  --border-ink: #2a3b58;
+  --border-subtle: #203049;
+  --border-hairline: #1a273d;
+  --shadow-color: rgba(2, 6, 23, 0.5);
+  --highlight-mark: rgba(59, 130, 246, 0.25);
+  --highlight-ink: #eff6ff;
+
+  --shadow-xs: 0 1px 2px rgba(2, 6, 23, 0.35);
+  --shadow-sm: 0 4px 12px rgba(2, 6, 23, 0.35);
+  --shadow-md: 0 12px 32px rgba(2, 6, 23, 0.45);
+  --shadow-lg: 0 22px 54px rgba(2, 6, 23, 0.55);
+
+  color-scheme: dark;
+}
